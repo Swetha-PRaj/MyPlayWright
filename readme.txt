@@ -1,0 +1,1 @@
+to execute the set of class add all those in the Package.json unser the script and use the command: npm run Demo
